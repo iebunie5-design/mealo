@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  background-color: #F8F9FA;
+  color: #2D3748;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  max-width: 375px;
+  margin: 0 auto;
+  min-height: 100vh;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  background: white;
+}
+
+@theme {
+  --color-brand-primary: #00C897;
+  --color-brand-secondary: #FF6B6B;
+  --color-brand-bg: #F8F9FA;
+  --color-brand-text: #2D3748;
+}
